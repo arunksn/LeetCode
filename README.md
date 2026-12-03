@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/PIXELL07/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/PIXELL07/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/PIXELL07/LeetCode/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/PIXELL07/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/PIXELL07/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PIXELL07/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/PIXELL07/LeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/PIXELL07/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/PIXELL07/LeetCode/tree/master/0069-sqrtx) |
 | [1095-find-in-mountain-array](https://github.com/PIXELL07/LeetCode/tree/master/1095-find-in-mountain-array) |
 ## Tree
 |  |
@@ -352,4 +354,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/PIXELL07/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/PIXELL07/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
